@@ -1,6 +1,7 @@
 # OrangSign (Linux)
 
 native Rust + [GPUI](https://gpui.rs/) rewrite
+Windows branch: https://github.com/Orang-Studio/OrangSign/tree/main
 
 ## Where the certificate lives
 
