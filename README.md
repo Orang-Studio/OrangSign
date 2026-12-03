@@ -22,6 +22,6 @@ orangsign                      # GUI
 orangsign --sign <file|folder> # sign
 ```
 
-## Why tf I made this
+## Why tf it exsists?
 
 for developer teams that need to sign their binaries, packages, or other build artifacts so systems can verify their authenticity. Code signing confirms that what you’re sending the genuine binary for your team and hasn’t been tampered with. Studios would refactor this code and make their own version of it (like changing the CN or something else).
